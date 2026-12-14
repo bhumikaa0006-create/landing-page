@@ -13,15 +13,15 @@
     rel="stylesheet">
   <style>
     :root {
-      --bg: #e9ddcc;
-      --surface: #f2e7d6;
-      --text: #32151d;
-      --muted: #725a51;
-      --line: #d5c1aa;
-      --a: #6c1d30;
-      --b: #a6774d;
-      --c: #481a26;
-      --btn-text: #f2e7d6;
+      --bg: #26000b;
+      --surface: #3a0b19;
+      --text: #fff5f5;
+      --muted: #d7b8c0;
+      --line: #633040;
+      --a: #800020;
+      --b: #b34a68;
+      --c: #4a0013;
+      --btn-text: #fff5f5;
       box-sizing: border-box;
       padding-top: env(safe-area-inset-top, 0px);
       padding-bottom: env(safe-area-inset-bottom, 0px);
@@ -30,34 +30,42 @@
 
     @media (prefers-color-scheme:light) {
       :root:not([data-theme="dark"]) {
-        --bg: #e9ddcc;
-        --surface: #f2e7d6;
-        --text: #32151d;
-        --muted: #725a51;
-        --line: #d5c1aa;
+        --bg: #f7edf0;
+        --surface: #fff8fa;
+        --text: #32101a;
+        --muted: #70505a;
+        --line: #ddc4cc;
+        --a: #800020;
+        --b: #a93c5b;
+        --c: #4a0013;
+        --btn-text: #fff5f5;
         color-scheme: light
       }
     }
 
     :root[data-theme="light"] {
-      --bg: #e9ddcc;
-      --surface: #f2e7d6;
-      --text: #32151d;
-      --muted: #725a51;
-      --line: #d5c1aa;
+      --bg: #f7edf0;
+      --surface: #fff8fa;
+      --text: #32101a;
+      --muted: #70505a;
+      --line: #ddc4cc;
+      --a: #800020;
+      --b: #a93c5b;
+      --c: #4a0013;
+      --btn-text: #fff5f5;
       color-scheme: light
     }
 
     :root[data-theme="dark"] {
-      --bg: #26151a;
-      --surface: #382128;
-      --text: #f6efe3;
-      --muted: #ccb8a7;
-      --line: #5a3b42;
-      --a: #c27b72;
-      --b: #d8b889;
-      --c: #8c4a56;
-      --btn-text: #2c171d;
+      --bg: #26000b;
+      --surface: #3a0b19;
+      --text: #fff5f5;
+      --muted: #d7b8c0;
+      --line: #633040;
+      --a: #800020;
+      --b: #b34a68;
+      --c: #4a0013;
+      --btn-text: #fff5f5;
       color-scheme: dark
     }
 
@@ -371,9 +379,78 @@
     }
 
     .final .btn {
-      background: #f2e7d6;
-      color: #32151d;
+      background: #fff5f5;
+      color: #4a0013;
       box-shadow: 0 10px 30px -10px rgba(0, 0, 0, .5)
+    }
+
+    .terms {
+      padding: 0 0 12px
+    }
+
+    .terms details {
+      max-width: 820px;
+      margin: 0 auto;
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      background: var(--surface);
+      overflow: hidden
+    }
+
+    .terms summary {
+      padding: 12px 20px;
+      color: var(--btn-text);
+      background: linear-gradient(135deg, var(--a), var(--c));
+      cursor: pointer;
+      font-weight: 700;
+      font-family: 'Syne', system-ui, sans-serif;
+      font-size: .92rem;
+      text-align: center;
+      list-style-position: inside;
+      transition: background .2s, color .2s
+    }
+
+    .terms details[open] summary {
+      background: linear-gradient(135deg, #a83d5c, #800020);
+      color: #fff5f5
+    }
+
+    .terms-content {
+      padding: 28px clamp(20px, 5vw, 40px);
+      text-align: left;
+      font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+      background: #e8d5b5;
+      color: #4a0013
+    }
+
+    .terms-content h2 {
+      margin-bottom: 8px
+    }
+
+    .terms-content h3 {
+      margin: 24px 0 8px;
+      font-size: 1.1rem
+    }
+
+    .terms-content p,
+    .terms-content li {
+      color: inherit
+    }
+
+    .terms-content ul {
+      padding-left: 22px
+    }
+
+    .terms-content li + li {
+      margin-top: 6px
+    }
+
+    .terms-contact {
+      margin-top: 24px
+    }
+
+    .terms-contact a {
+      color: inherit
     }
 
     footer {
@@ -478,6 +555,94 @@
         <p>Seats are limited so every table stays small and personal. Grab yours now.</p>
         <a class="btn" data-form href="https://forms.gle/Q1AmftRThngNuZ3A9">Join the next meetup →</a>
       </div>
+    </section>
+
+    <section class="terms" aria-label="Terms and conditions">
+      <details>
+        <summary>Read Terms &amp; Conditions</summary>
+        <div class="terms-content">
+          <h2>STRANGERS SOCIETY</h2>
+          <h3>Terms &amp; Conditions</h3>
+          <p>By registering for or participating in a Strangers Society meetup, you agree to the following terms:</p>
+
+          <h3>1. About Us</h3>
+          <p>Strangers Society is a social experience platform that organises one-on-one meetups to help people connect
+            with new individuals. We are not a dating or matchmaking platform.</p>
+
+          <h3>2. Eligibility</h3>
+          <ul>
+            <li>Participants must be 18 years or above.</li>
+            <li>All registration details must be accurate and genuine.</li>
+            <li>Registration does not guarantee a confirmed booking.</li>
+          </ul>
+
+          <h3>3. Bookings &amp; Payments</h3>
+          <ul>
+            <li>A booking is confirmed only after successful payment and confirmation from our team.</li>
+            <li>Once booked, participants are expected to attend on time.</li>
+            <li>Meetup details will be shared with confirmed participants.</li>
+          </ul>
+
+          <h3>4. Code of Conduct</h3>
+          <ul>
+            <li>Treat everyone with respect and maintain appropriate behaviour.</li>
+            <li>Harassment, abusive language or inappropriate conduct will not be tolerated.</li>
+            <li>Respect everyone’s personal boundaries and privacy.</li>
+            <li>Strangers Society reserves the right to remove or ban anyone violating these rules.</li>
+          </ul>
+
+          <h3>5. Safety &amp; Responsibility</h3>
+          <ul>
+            <li>Meetups are organised at public venues.</li>
+            <li>Participants are responsible for their own personal belongings and conduct.</li>
+            <li>Any uncomfortable or inappropriate experience should be reported to our team.</li>
+            <li>Participants should interact responsibly and respect each other’s boundaries.</li>
+          </ul>
+
+          <h3>6. Refund &amp; Cancellation Policy</h3>
+          <ul>
+            <li>All bookings are strictly non-refundable once confirmed.</li>
+            <li>No refunds will be provided for personal reasons, change of plans, late arrival or failure to attend.</li>
+            <li>Refunds will only be issued if a meetup is cancelled by Strangers Society, regardless of the reason for
+              cancellation.</li>
+            <li>In such cases, the applicable booking amount will be refunded through the original payment method.</li>
+          </ul>
+
+          <h3>7. Privacy &amp; Photography</h3>
+          <ul>
+            <li>Personal information will only be used for registration, communication and meetup-related purposes,
+              subject to our Privacy Policy.</li>
+            <li>Sharing another participant’s personal details, photos or conversations without consent is not
+              permitted.</li>
+            <li>Photography or video recording requires the consent of the people involved.</li>
+          </ul>
+
+          <h3>8. Changes &amp; Cancellation by Strangers Society</h3>
+          <p>Strangers Society reserves the right to modify, reschedule or cancel any meetup when necessary.
+            Participants will be informed of any significant changes.</p>
+
+          <h3>9. Limitation of Responsibility</h3>
+          <ul>
+            <li>Strangers Society facilitates social meetups but does not guarantee compatibility, friendship, personal
+              relationships or any particular outcome.</li>
+            <li>We are not responsible for the personal opinions, actions or conduct of participants outside our
+              reasonable control.</li>
+            <li>Participants are responsible for their own decisions and interactions.</li>
+            <li>Nothing in these Terms excludes any liability that cannot legally be excluded under applicable law.</li>
+          </ul>
+
+          <h3>10. Acceptance of Terms</h3>
+          <p>By completing a booking or participating in a meetup, you confirm that you have read and agreed to these
+            Terms &amp; Conditions.</p>
+
+          <div class="terms-contact">
+            <strong>Strangers Society</strong>
+            <p>Jaipur, Rajasthan, India<br>
+              Instagram: <a href="https://www.instagram.com/strangerssociety_/" target="_blank" rel="noopener">@strangerssociety_</a><br>
+              Email: <a href="mailto:Stangerssociety@gmail.com">Stangerssociety@gmail.com</a></p>
+          </div>
+        </div>
+      </details>
     </section>
   </main>
 
