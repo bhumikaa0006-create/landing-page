@@ -400,27 +400,42 @@
 
     .terms summary {
       padding: 12px 20px;
-      color: var(--btn-text);
-      background: linear-gradient(135deg, var(--a), var(--c));
+      color: #4a0013;
+      background: #fff5f5;
       cursor: pointer;
       font-weight: 700;
       font-family: 'Syne', system-ui, sans-serif;
       font-size: .92rem;
       text-align: center;
       list-style-position: inside;
-      transition: background .2s, color .2s
+      transition: background .2s, color .2s, transform .2s, box-shadow .2s
+    }
+
+    .terms summary:hover {
+      background: #fff;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 16px rgba(74, 0, 19, .18)
+    }
+
+    .terms summary:active {
+      transform: translateY(0) scale(.99)
+    }
+
+    .terms summary:focus-visible {
+      outline: 3px solid #b34a68;
+      outline-offset: -3px
     }
 
     .terms details[open] summary {
-      background: linear-gradient(135deg, #a83d5c, #800020);
-      color: #fff5f5
+      background: #fff5f5;
+      color: #4a0013
     }
 
     .terms-content {
       padding: 28px clamp(20px, 5vw, 40px);
       text-align: left;
       font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-      background: #e8d5b5;
+      background: #e8e0d1;
       color: #4a0013
     }
 
